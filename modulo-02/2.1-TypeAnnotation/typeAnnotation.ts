@@ -1,9 +1,9 @@
 // Type Annotation Variável 
-let nome: String = "Rafael Viana";
+let nome: string = "Rafael Viana";
 console.log(nome);
 
 // Type Annotation Array 
-let cidades: String[] = ['Araguaína', 'Brasília', 'São Paulo', 'Jericoacoara'];
+let cidades: string[] = ['Araguaína', 'Brasília', 'São Paulo', 'Jericoacoara'];
 console.log(cidades);
 
 // Type Annotation Objetos 
